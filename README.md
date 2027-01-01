@@ -4,9 +4,9 @@ Custom **ESP-IDF / FreeRTOS** flight controller and two-way telemetry stack writ
 
 > **Flight Demo:** *[https://youtube.com/shorts/wAt1p7REQpA?feature=share]]*
 > 
-> **Transmitter and Receiver:** *<img width="1280" height="960" alt="WhatsApp Image 2027-01-01 at 19 13 31" src="https://github.com/user-attachments/assets/158fa8bf-b71d-47fa-90b8-acb4a61fed47" />
+> **Transmitter and Receiver:** <img width="1280" height="960" alt="WhatsApp Image 2027-01-01 at 19 13 31" src="https://github.com/user-attachments/assets/158fa8bf-b71d-47fa-90b8-acb4a61fed47" />
 <img width="1280" height="960" alt="WhatsApp Image 2027-01-01 at 19 13 30" src="https://github.com/user-attachments/assets/ceff2734-0d0f-40bd-aabd-3d82f9d79777" />
-*
+
 
 ---
 
