@@ -2,7 +2,7 @@
 
 Custom **ESP-IDF / FreeRTOS** flight controller and two-way telemetry stack written in C++ for an X-frame quadcopter. Built from scratch around an Eigen **9-DOF quaternion Kalman filter**, a **cascaded angle/rate PID** controller, custom sensor/radio drivers, and a hand-coded **RMT-based DShot** ESC driver on a custom 2-layer KiCad PCB.
 
-> **Flight Demo:** *[Add link to an unlisted 20–30 s outdoor hover / step-response video here]*
+> **Flight Demo:** *[https://youtube.com/shorts/wAt1p7REQpA?feature=share]]*
 > 
 > **Hardware Photo / PCB Render:** *[Optional: add an image from `docs/` here]*
 
