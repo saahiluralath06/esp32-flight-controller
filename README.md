@@ -62,6 +62,14 @@ esp32-flight-controller/
 
 ---
 
+## Engineering Milestones
+1. **Getting DShot300 working:** I bought my ESC's earlier in August. I had not planned to implement DShot at the time, they were BLHeli_S ESC's. Which meant they did support Dshot out of the box. But my specific ESC had a signal capacitor which I didn't know about. I used this YouTube video to find and remove that capacitor:*[https://youtu.be/8OjyuRDKZMQ?si=KCYZlweg5SR1_zNq]*. Finally I had my motors spinning.
+2. **Hardware Issues and multiple failures:** The biggest problem with the progression while leading up to the final build was that I was relying on perfboards for way too long. These were soldered by hand, took a lot of time to do properly, and sometimes even a single mistake meant I either had to desolder a lot of components I soldered earlier which lead to them being damaged in the process and having to spend more on sensors. The solution to this was female header pins, but these were not reliable at all due to the vibrations on the quad, specifically during landing. I finally decided on getting **designing and getting a PCB manufactured** and relying on **JST-XH connectors**. This was the biggest upgrade in my hardware reliability while maintaining **modularity**.
+3. **Getting it to Hover**: Getting the quad to hover semi-decently took a few hardware iterations as well. Even after having my (poorly tuned) Quaternion based Kalman Filter, the quad kept backflipping as soon as I got to hover RPM. This was fixed instantly as soon as I turned on the inbuilt DLPF on the MPU6500. After it got hovering, I had to fix the constant drift which I figured must be because of the poorly tuned Kalman Fiter. I logged readings for gyro and acc at hover throttle and derived the covariance matrices of Q and R from there. Effective filter time constant appx 2.14 s. This fixed a lot of the drift, which was further minimized by adding a little bit of trim to the PID loop.
+4. **Roll and Pitch Control**: After implementing a proper hover, as soon as I soldered on and wired a joystick to my transmitter and began controlling the drone using that, I noticed a massive overshoot. Increasing the D term resulted in the motors jittering, ringing and getting hot. This was fixed instantly by using a cascaded outer P angle and inner PI rate loop. Here is an outdoor test flight: *[https://youtube.com/shorts/wAt1p7REQpA?feature=share]*, Achieving 4.46% overshoot, 436 ms rise time, and ~0.7 s settling time.
+
+
+
 ## License
 
 This project is licensed under the terms of the [LICENSE](LICENSE) file in this repository.
