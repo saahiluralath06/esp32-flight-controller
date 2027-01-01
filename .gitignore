@@ -15,4 +15,4 @@ sdkconfig.old
 .cache/
 
 # Raw serial logs (remove this line if you want to keep log.* files)
-log.*
+
